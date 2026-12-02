@@ -33,13 +33,13 @@ Four machine learning models were implemented to predict employee turnover.
 The models used in this project were:
 
 1.	[Logistic Regression]
-2.	
+	
 3.	[Random Forest]
-4.	
+	
 5.	[Decision Tree]
-6.	
+	
 7.	[Gradient Boosting]
-8.	
+	
 Each model was trained and tested using the prepared dataset. Their results were then compared to determine which model performed best.
 
 # 5. Model Evaluation and Comparison
